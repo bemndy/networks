@@ -2,3 +2,4 @@
 cgrab
 scans/
 __pycache__/
+cp2/*.pcap
